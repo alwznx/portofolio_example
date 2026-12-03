@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Ahmad Alwi Tio Wicaksono, an Information Technology Education student and web developer based in Indonesia.">
+    <meta name="theme-color" content="#232530">
+    <title>Alwi Tio | Personal Portfolio</title>
+    <link rel="icon" href="assets/img/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="#home" class="nav__logo">Alwi <span>Tio.</span></a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="#home" class="nav__link active-link" aria-current="location">Home</a></li>
+                    <li><a href="#about" class="nav__link">About</a></li>
+                    <li><a href="#skills" class="nav__link">Skills</a></li>
+                    <li><a href="#experience" class="nav__link">Experience</a></li>
+                    <li><a href="#projects" class="nav__link">Projects</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <button class="nav__close icon-button" id="nav-close" type="button" aria-label="Close navigation"><i class="ri-close-line" aria-hidden="true"></i></button>
+            </div>
+            <button class="nav__toggle icon-button" id="nav-toggle" type="button" aria-label="Open navigation" aria-controls="nav-menu" aria-expanded="false"><i class="ri-menu-line" aria-hidden="true"></i></button>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__content" data-reveal>
+                    <p class="home__eyebrow">Hello, <span>I'm</span></p>
+                    <h1 class="home__title">Alwi Tio</h1>
+                    <h2 class="home__role">Web &amp; Backend Developer</h2>
+                    <p class="home__description">An Information Technology Education student at Universitas Negeri Surabaya, passionate about building meaningful digital solutions through web development, data, and technology.</p>
+                    <div class="home__actions">
+                        <a href="#contact" class="button">Let's Talk <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        <a href="#projects" class="button button--outline">View Projects</a>
+                    </div>
+                    <div class="home__social" aria-label="Social media">
+                        <a href="https://www.instagram.com/alwitiow_/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+                        <a href="#contact" class="social-link" aria-label="Contact me"><i class="ri-mail-line" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="portrait portrait--home" data-reveal>
+                    <div class="portrait__shape">
+                        <div class="portrait__fallback" aria-hidden="true"><i class="ri-user-3-line"></i><span>AT</span></div>
+                        <img src="assets/img/home-perfil.png" alt="Portrait of Alwi Tio" class="portrait__image" width="480" height="500" data-asset>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section section--alt" id="about">
+            <div class="about__container container grid">
+                <div class="portrait portrait--about" data-reveal>
+                    <div class="portrait__shape">
+                        <div class="portrait__fallback" aria-hidden="true"><i class="ri-user-3-line"></i><span>AT</span></div>
+                        <img src="assets/img/about-perfil.png" alt="Alwi Tio" class="portrait__image" width="440" height="460" loading="lazy" data-asset>
+                    </div>
+                </div>
+                <div class="about__content" data-reveal>
+                    <p class="section__subtitle">My <span>Intro</span></p>
+                    <h2 class="section__title">About Me</h2>
+                    <p>I'm Ahmad Alwi Tio Wicaksono, an Information Technology Education student at Universitas Negeri Surabaya (UNESA), Indonesia.</p>
+                    <p>I enjoy turning real-world problems into practical digital products, with a particular interest in backend development, database management, and user-focused web applications.</p>
+                    <p>Beyond technology, I value collaboration, organizational experience, and continuous learning.</p>
+                    <a href="assets/pdf/cv-alwi.pdf" class="button" download>Download CV <i class="ri-download-2-line" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section" id="skills">
+            <div class="skills__container container grid">
+                <div class="skills__content" data-reveal>
+                    <p class="section__subtitle">Favorite <span>Skills</span></p>
+                    <h2 class="section__title">My Skills</h2>
+                    <p>Technologies and tools I use and continue to develop through academic work, internships, and personal projects.</p>
+                    <a href="#projects" class="button">See Projects <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                </div>
+                <div class="skills__groups grid" data-reveal>
+                    <div class="skill-group">
+                        <h3><i class="ri-code-s-slash-line" aria-hidden="true"></i> Development</h3>
+                        <ul class="skill-list">
+                            <li>HTML &amp; CSS</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>React</li><li>Tailwind CSS</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3><i class="ri-database-2-line" aria-hidden="true"></i> Data &amp; Tools</h3>
+                        <ul class="skill-list">
+                            <li>MySQL</li><li>SQLite</li><li>Git &amp; GitHub</li><li>Livewire</li><li>Bootstrap</li><li>VS Code</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services section section--alt" id="services">
+            <div class="container">
+                <div class="section__heading" data-reveal>
+                    <p class="section__subtitle">What <span>I Do</span></p>
+                    <h2 class="section__title">Areas of Interest</h2>
+                </div>
+                <div class="services__grid grid">
+                    <article class="service-card" data-reveal><i class="ri-layout-3-line service-card__icon" aria-hidden="true"></i><h3>Web Development</h3><p>Responsive websites and web applications with accessible, user-focused interfaces.</p></article>
+                    <article class="service-card" data-reveal><i class="ri-server-line service-card__icon" aria-hidden="true"></i><h3>Backend Development</h3><p>Application logic, databases, authentication, and structured data workflows.</p></article>
+                    <article class="service-card" data-reveal><i class="ri-bar-chart-box-line service-card__icon" aria-hidden="true"></i><h3>Data &amp; Digital Solutions</h3><p>Organizing information and exploring practical digital tools to support everyday operations.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="experience section" id="experience">
+            <div class="container">
+                <div class="section__heading" data-reveal><p class="section__subtitle">My <span>Journey</span></p><h2 class="section__title">Experience &amp; Organizations</h2></div>
+                <div class="experience__grid grid">
+                    <div class="experience__column" data-reveal>
+                        <h3 class="experience__heading"><i class="ri-briefcase-4-line" aria-hidden="true"></i> Professional &amp; Education</h3>
+                        <div class="timeline">
+                            <article class="timeline__item"><span class="timeline__date">Jun – Nov 2026</span><h4>Backend Developer &amp; Data Analyst Intern</h4><p class="timeline__place">Bank Jatim · Kediri Branch</p><p>Contributed to the development of a web-based credit administration system as part of an internship team.</p></article>
+                            <article class="timeline__item"><span class="timeline__date">Undergraduate Student</span><h4>Information Technology Education</h4><p class="timeline__place">Universitas Negeri Surabaya</p><p>Exploring software development, technology education, and project-based learning.</p></article>
+                        </div>
+                    </div>
+                    <div class="experience__column" data-reveal>
+                        <h3 class="experience__heading"><i class="ri-team-line" aria-hidden="true"></i> Organizational Experience</h3>
+                        <div class="timeline">
+                            <article class="timeline__item"><span class="timeline__date">2025 – Present</span><h4>External Affairs Member</h4><p class="timeline__place">HMP PTI UNESA</p></article>
+                            <article class="timeline__item"><span class="timeline__date">2025 – Present</span><h4>Human Resource Development (PSDM)</h4><p class="timeline__place">FORMARA UNESA</p></article>
+                            <article class="timeline__item"><span class="timeline__date">2025</span><h4>Future Leaders Participant</h4><p class="timeline__place">AIESEC in Surabaya</p></article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section section--alt" id="projects">
+            <div class="container">
+                <div class="section__heading" data-reveal><p class="section__subtitle">My <span>Work</span></p><h2 class="section__title">Recent Projects</h2></div>
+                <div class="projects__grid grid">
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__media"><div class="project-card__fallback" aria-hidden="true"><i class="ri-bank-line"></i><span>SIAK</span></div><img src="assets/img/project-siak.webp" alt="SIAK credit administration application" width="640" height="420" loading="lazy" data-asset></div>
+                        <div class="project-card__body"><p class="project-card__category">Internship Project</p><h3>SIAK Bank Jatim</h3><p>A team-built web application supporting credit documentation and administrative workflows.</p><ul class="tags" aria-label="Technologies"><li>Laravel</li><li>MySQL</li><li>Livewire</li></ul><details class="project-details"><summary>Project details <i class="ri-arrow-down-s-line" aria-hidden="true"></i></summary><p>Contributed backend and data work for document completeness checks, collateral archive tracking, and role-based access. Internal project; no public demo included.</p></details></div>
+                    </article>
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__media"><div class="project-card__fallback" aria-hidden="true"><i class="ri-pulse-line"></i><span>Ritme</span></div><img src="assets/img/project-ritme.webp" alt="Ritme productivity and digital wellbeing application" width="640" height="420" loading="lazy" data-asset></div>
+                        <div class="project-card__body"><p class="project-card__category">Competition Project · In Development</p><h3>Ritme</h3><p>An adaptive productivity and digital wellbeing web application for healthier daily routines.</p><ul class="tags" aria-label="Technologies"><li>Laravel</li><li>React</li><li>Tailwind CSS</li></ul><details class="project-details"><summary>Project details <i class="ri-arrow-down-s-line" aria-hidden="true"></i></summary><p>Designed around mood and energy check-ins, task planning, focus sessions, and wellbeing reflections. Features are being developed progressively.</p></details></div>
+                    </article>
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__media"><div class="project-card__fallback" aria-hidden="true"><i class="ri-community-line"></i><span>Jerukwangi</span></div><img src="assets/img/project-jerukwangi.webp" alt="Jerukwangi village information website prototype" width="640" height="420" loading="lazy" data-asset></div>
+                        <div class="project-card__body"><p class="project-card__category">Personal Project · Prototype</p><h3>Jerukwangi Village Website</h3><p>An independent village information website concept highlighting local culture and community potential.</p><ul class="tags" aria-label="Technologies"><li>Astro</li><li>TypeScript</li><li>Tailwind CSS</li></ul><details class="project-details"><summary>Project details <i class="ri-arrow-down-s-line" aria-hidden="true"></i></summary><p>A local development prototype, not an official government website. Public information pages and an administration concept are part of its scope.</p></details></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__heading" data-reveal><p class="section__subtitle">Get In <span>Touch</span></p><h2 class="section__title">Contact Me</h2><p>Let's connect, collaborate, or discuss your next idea.</p></div>
+                <div class="contact__grid grid">
+                    <div class="contact__info" data-reveal>
+                        <div class="contact-card"><i class="ri-map-pin-line" aria-hidden="true"></i><div><h3>Location</h3><p>Indonesia</p></div></div>
+                        <a href="https://www.instagram.com/alwitiow_/" target="_blank" rel="noopener noreferrer" class="contact-card"><i class="ri-instagram-line" aria-hidden="true"></i><div><h3>Instagram</h3><p>@alwitiow_</p></div><i class="ri-arrow-right-up-line contact-card__arrow" aria-hidden="true"></i></a>
+                    </div>
+                    <form class="contact__form" id="contact-form" data-reveal>
+                        <div class="contact__fields grid">
+                            <label class="field">Your name<input type="text" name="name" placeholder="Enter your name" autocomplete="name" required maxlength="100"></label>
+                            <label class="field">Your email<input type="email" name="email" placeholder="Enter your email" autocomplete="email" required maxlength="254"></label>
+                        </div>
+                        <label class="field">Your message<textarea name="message" rows="6" placeholder="Tell me about your idea" required maxlength="3000"></textarea></label>
+                        <button type="submit" class="button">Open Email Draft <i class="ri-send-plane-line" aria-hidden="true"></i></button>
+                        <p class="contact__note">This form opens your email application. Nothing is sent automatically.</p>
+                        <p class="contact__status" id="contact-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container grid">
+            <div><a class="footer__logo" href="#home">Alwi <span>Tio.</span></a><p>Web &amp; Backend Developer</p></div>
+            <div class="footer__social"><a href="https://www.instagram.com/alwitiow_/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a><a href="#contact" class="social-link" aria-label="Contact me"><i class="ri-mail-line" aria-hidden="true"></i></a></div>
+            <p class="footer__copy">© <span id="year">2026</span> Alwi Tio. All rights reserved.</p>
+        </div>
+    </footer>
+    <a href="#home" id="scroll-up" class="scroll-up" aria-label="Back to top"><i class="ri-arrow-up-line" aria-hidden="true"></i></a>
+</body>
+</html>
